@@ -1,0 +1,11 @@
+{
+  "name": "threejs",
+  "displayName": "Three.js Skills",
+  "version": "1.0.0",
+  "description": "Skills for writing current three.js: scenes, geometry, materials, lighting, shaders, loaders, physics, WebXR, React Three Fiber, performance and glTF assets.",
+  "author": { "name": "CloudAI-X", "url": "https://github.com/CloudAI-X" },
+  "homepage": "https://github.com/doc001/threejs-skills",
+  "repository": "https://github.com/doc001/threejs-skills",
+  "license": "MIT",
+  "keywords": ["threejs", "webgl", "webgpu", "3d", "react-three-fiber"]
+}

@@ -10,6 +10,15 @@ Claude Code knows three.js from its training data, which mixes many releases. A 
 
 ## Installation
 
+As a Claude Code plugin (run inside Claude Code):
+
+```text
+/plugin marketplace add doc001/threejs-skills
+/plugin install threejs@threejs-skills
+```
+
+The skills then appear as `threejs:threejs-<topic>`. Use the plugin or one of the copy methods below, not both, or each skill loads twice.
+
 With the [skills](https://skills.sh) CLI:
 
 ```bash
