@@ -1,0 +1,13 @@
+{
+  "name": "threejs-skills",
+  "description": "Three.js skills for Claude Code",
+  "owner": { "name": "doc001", "url": "https://github.com/doc001" },
+  "plugins": [
+    {
+      "name": "threejs",
+      "source": "./",
+      "description": "Skills for writing current three.js code",
+      "category": "development"
+    }
+  ]
+}
